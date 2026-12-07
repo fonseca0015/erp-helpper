@@ -4,7 +4,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "http://100.53.144.10:5000/search_fast",
+        "url": "https://iqawo2kxek.execute-api.us-east-1.amazonaws.com/search_fast",
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={\n  \"query\": \"{{ $json.body.pergunta || $json.body.query || $json.body.user_message }}\"\n}",
